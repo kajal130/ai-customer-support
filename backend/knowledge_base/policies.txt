@@ -1,0 +1,53 @@
+
+COMPANY CUSTOMER SUPPORT POLICIES
+
+[ORDER POLICY]
+Customers can check the current status of their orders.
+Order statuses include pending, confirmed, shipped,
+delivered, and cancelled.
+Customers can only access their own orders.
+
+[SHIPPING POLICY]
+Standard delivery takes 3 to 7 business days after shipping.
+Delivery delays may occur due to logistics issues.
+Customers can create a support ticket for delayed orders.
+
+[CANCELLATION POLICY]
+Orders can be cancelled before they are shipped.
+Shipped or delivered orders cannot be directly cancelled.
+
+[RETURN POLICY]
+Customers can request a return within 7 days of delivery.
+Returned products must be in their original condition.
+Return requests are subject to verification.
+
+[REFUND POLICY]
+Refund requests must be linked to a valid customer order.
+Refund eligibility must be verified before approval.
+The refund amount cannot exceed the eligible order amount.
+Eligible refunds up to INR 5000 may be automatically approved.
+Refunds above INR 5000 require human review and approval.
+Duplicate refunds are not allowed.
+Approved refunds may take 5 to 7 business days to process.
+
+[ESCALATION POLICY]
+Refund requests above INR 5000 must be escalated
+to a human support agent.
+Complex complaints and unresolved issues may also
+be escalated for human assistance.
+The AI agent cannot bypass human approval requirements.
+
+[PRIVACY AND SECURITY POLICY]
+Customer information must remain confidential.
+Customers cannot access other customers' information.
+The AI agent must never disclose passwords, tokens,
+database credentials, or confidential information.
+All actions must respect user authorization.
+
+[SUPPORT POLICY]
+Customers can create support tickets for their issues.
+Customers can communicate with support through ticket messages.
+Closed tickets cannot accept new messages.
+The AI agent must not invent order details or policy information.
+If information is unavailable, the agent should request
+clarification or recommend human assistance.
