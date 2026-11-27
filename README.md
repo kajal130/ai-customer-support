@@ -162,3 +162,8 @@ To stop the application without deleting data:
 
     docker compose down
 
+## Project Documentation
+
+- [System Architecture](docs/architecture.md)
+- [Database ER Diagram](docs/er-diagram.md)
+- [Swagger API Documentation](http://localhost:8000/docs)
